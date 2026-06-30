@@ -216,7 +216,7 @@ animation: fadeIn 2s forwards;
 
 <script>
 
-const API_KEY = "AQ.Ab8RN6J8Wsb-W01GIeDaddL8WhNbBwOWFP14x4yVTWcNIVxyhA";
+const API_KEY = "AQ.Ab8RN6IxXM5eF7ZBmG7JLzlZV7Q8BC-ueMnU9TK4AaGitIkyRA";
 
 function enterSend(event){
     if(event.key === "Enter"){
@@ -247,7 +247,7 @@ async function procurarResposta(pergunta){
 
         {
             palavras:["curso","imptel"],
-            resposta:"O IMPTEL disponibiliza cursos técnicos e profissionais. Para mais informações consulte a secretaria académica."
+            resposta:"O IMPTEL disponibiliza cursos técnicos e profissionais.  Para mais informações consulte a secretaria académica."
         },
 
         {
@@ -272,12 +272,12 @@ async function procurarResposta(pergunta){
 
         {
             palavras:["telefone","imptel"],
-            resposta:"Para informações oficiais contacte a secretaria do IMPTEL."
+            resposta:"Para informações oficiais contacte a secretaria do IMPTEL.Ou ligue para o seguinte terminal 9xx xxx xxx"
         },
 
         {
             palavras:["contacto","imptel"],
-            resposta:"Para informações oficiais contacte a secretaria do IMPTEL."
+            resposta:"Para informações oficiais contacte a secretaria do IMPTEL.Ou ligue para o seguinte terminal 9xx xxx xxxa"
         },
 
         {
@@ -330,7 +330,7 @@ async function procurarResposta(pergunta){
     }
 
     if(userText.includes("curso") || userText.includes("cursos")){
-        return "O IMPTEL disponibiliza cursos técnicos e profissionais.";
+        return "O IMPTEL disponibiliza cursos técnicos e profissionais.Dentre eles temos ps seguintes: Tecnico Informatica|| Electrónica e Telecomunicações.";
     }
 
     if(userText.includes("professor") || userText.includes("professores")){
